@@ -1,4 +1,4 @@
-# PHCL-for-Camera-based-Respiratory-Imaging
+# Camera-based-Multi-Vital-Monitor-in-ICU
 
 This repository contains the official supplementary materials for the paper "A Ubiquitous Platform for Camera-based Multi-Parameter Vital Signs Monitoring in Hospital ICUs: A Double-Center Clinical Study".
 
